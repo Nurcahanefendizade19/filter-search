@@ -1,0 +1,25 @@
+button{
+
+width: 120px;
+height: 40px;
+background-color: violet;
+
+}
+
+img{
+  width: 200px;
+  height: 300px;
+}
+
+.cards{
+
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+}
